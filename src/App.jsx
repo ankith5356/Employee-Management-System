@@ -2,7 +2,9 @@ import React from 'react'
 
 const App = () => {
   return (
-    <div>App</div>
+    <div  className='h-screen w-full bg-black  text-white'>
+      <h1 className='text-2xl font-bold'>Hello</h1>
+    </div>
   )
 }
 
