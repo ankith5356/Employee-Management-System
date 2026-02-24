@@ -1,12 +1,14 @@
 import React from 'react'
 import Login from './components/Auth/Login'
 import EmployeeDashboard from './components/Dashboard/EmployeeDashboard'
+import AdminDashboard from './components/Dashboard/AdminDashboard'
 
 const App = () => {
   return (
-    <div  className='h-screen w-full bg-black  text-white'>
+    <div  className='min-h-screen w-full bg-black  text-white overflow-auto'>
      {/* <Login /> */}
-     <EmployeeDashboard />
+     {/* <EmployeeDashboard /> */}
+     <AdminDashboard />
     </div>
   )
 }
