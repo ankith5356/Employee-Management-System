@@ -4,6 +4,10 @@
     display: none;
 }
 
+#tasklistnumber::-webkit-scrollbar{
+    display: none;
+}
+
 #alltask::-webkit-scrollbar{
     display: none;
 }
