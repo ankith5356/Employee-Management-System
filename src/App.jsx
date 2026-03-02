@@ -1,8 +1,9 @@
-import React, { useEffect,useState } from 'react'
+import React, { useContext, useEffect,useState } from 'react'
 import Login from './components/Auth/Login'
 import EmployeeDashboard from './components/Dashboard/EmployeeDashboard'
 import AdminDashboard from './components/Dashboard/AdminDashboard'
-import { getLoacalStorage, setLocalStorage } from './utils/localStorage'
+import { getLocalStorage, setLocalStorage } from './utils/localStorage'
+import { AuthContext } from './context/AuthProvider'
 
 const App = () => {
   // useEffect(()=>{
@@ -11,12 +12,15 @@ const App = () => {
   // })
   const [user, setUser] = useState(null)
 
+  const authData = useContext(AuthContext)
+  console.log(authData)
+
   const handleLogin=(email,password)=>{
     if(email == "admin@yo.com" && password == "123"){
       setUser('admin')
       console.log("Admin Here")
     }else if
-         (email == "user@yo.com" && password == "123"){
+         (authData && authData.employees.find((e)=>email == e.email && password == e.password)){
           setUser('employee')
       console.log("Employee Here")
     }else{
