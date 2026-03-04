@@ -5,8 +5,8 @@ const employees = [
     email: "employee1@example.com",
     password: 123,
     taskNumbers: {
-      active: 2,
-      newTask: 1,
+      active: 3,
+      newTask: 2,
       completed: 1,
       failed: 0
     },
@@ -49,10 +49,10 @@ const employees = [
     email: "employee2@example.com",
     password: 123,
     taskNumbers: {
-      active: 2,
+      active: 1,
       newTask: 1,
-      completed: 1,
-      failed: 0
+      completed: 2,
+      failed: 1
     },
     tasks: [
       {
@@ -93,9 +93,9 @@ const employees = [
     email: "employee3@example.com",
     password: 123,
     taskNumbers: {
-      active: 2,
+      active: 4,
       newTask: 1,
-      completed: 1,
+      completed: 0,
       failed: 0
     },
     tasks: [
@@ -138,9 +138,9 @@ const employees = [
     password: 123,
     taskNumbers: {
       active: 2,
-      newTask: 1,
-      completed: 1,
-      failed: 0
+      newTask: 0,
+      completed: 3,
+      failed: 1
     },
     tasks: [
       {
@@ -181,10 +181,10 @@ const employees = [
     email: "employee5@example.com",
     password: 123,
     taskNumbers: {
-      active: 2,
-      newTask: 1,
+      active: 1,
+      newTask: 2,
       completed: 1,
-      failed: 0
+      failed: 2
     },
     tasks: [
       {
@@ -239,3 +239,5 @@ const employees = [
    
    return{employees,admin}
    }
+
+  //  { "admin":{ "id":1, "email":"admin@example.com", "password":123 } } "do one thing, give each employee(create a data like admin with same password for 5 employees) a task array with 3-10 task with properties like active (true or false), new Task (true or false), completed(true or false), failed(true or false), and task title, task description, task date, category"
