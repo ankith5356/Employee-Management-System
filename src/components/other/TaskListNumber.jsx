@@ -1,13 +1,30 @@
 import React from "react";
-import TaskListNumberCard from "./TaskListNumberCard";
 
-const TaskListNumber = (props) => {
+const TaskListNumber = ({ data }) => {
   return (
-    <div id="tasklistnumber" className="flex justify-between mt-10 gap-5  screen overflow-auto">
-      <TaskListNumberCard color="bg-green-400" task='2' taskTitle='New Task'/>
-      <TaskListNumberCard color="bg-red-400" task='1' taskTitle='Completed  Task'/>
-      <TaskListNumberCard className='text-black' color="bg-blue-400" task='0' taskTitle='Accepted  Task'/>
-      <TaskListNumberCard color="bg-yellow-400" task='0' taskTitle='Failed  Task'/>
+    <div
+      id="tasklistnumber"
+      className="flex justify-between mt-10 gap-5  screen overflow-auto"
+    >
+      <div className={`rounded-xl bg-green-400 w-[45%] px-10 py-5`}>
+        <h2 className="text-3xl font-semibold">{data.taskNumbers.newTask}</h2>
+        <h3 className="text-xl font-medium">New Task</h3>
+      </div>
+
+      <div className={`rounded-xl bg-red-400 w-[45%] px-10 py-5`}>
+        <h2 className="text-3xl font-semibold">{data.taskNumbers.active}</h2>
+        <h3 className="text-xl font-medium">Active Task</h3>
+      </div>
+
+      <div className={`rounded-xl text-black bg-blue-400 w-[45%] px-10 py-5`}>
+        <h2 className="text-3xl font-semibold">{data.taskNumbers.completed}</h2>
+        <h3 className="text-xl font-medium">Completed Task</h3>
+      </div>
+
+      <div className={`rounded-xl bg-yellow-400 w-[45%] px-10 py-5`}>
+        <h2 className="text-3xl font-semibold">{data.taskNumbers.failed}</h2>
+        <h3 className="text-xl font-medium">Failed Task</h3>
+      </div>
     </div>
   );
 };

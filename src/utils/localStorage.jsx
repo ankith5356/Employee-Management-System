@@ -2,7 +2,7 @@ const employees = [
   {
     id: 1,
     firstName: "Aarav",
-    email: "employee1@example.com",
+    email: "e@e.com",
     password: 123,
     taskNumbers: {
       active: 3,
@@ -17,9 +17,19 @@ const employees = [
         completed: false,
         failed: false,
         title: "Prepare Monthly Report",
-        description: "Compile and prepare the monthly performance report.",
+        description: "Compile monthly performance report.",
         date: "2026-02-26",
         category: "Reporting"
+      },
+      {
+        active: true,
+        newTask: true,
+        completed: false,
+        failed: false,
+        title: "Client Presentation",
+        description: "Prepare client presentation slides.",
+        date: "2026-02-27",
+        category: "Management"
       },
       {
         active: true,
@@ -27,8 +37,8 @@ const employees = [
         completed: false,
         failed: false,
         title: "Team Meeting",
-        description: "Attend weekly team sync meeting.",
-        date: "2026-02-27",
+        description: "Attend weekly sync meeting.",
+        date: "2026-02-28",
         category: "Management"
       },
       {
@@ -37,21 +47,22 @@ const employees = [
         completed: true,
         failed: false,
         title: "Update Dashboard",
-        description: "Refresh analytics dashboard data.",
+        description: "Refresh analytics dashboard.",
         date: "2026-02-20",
         category: "Analytics"
       }
     ]
   },
+
   {
     id: 2,
     firstName: "Vivaan",
     email: "employee2@example.com",
     password: 123,
     taskNumbers: {
-      active: 1,
+      active: 2,
       newTask: 1,
-      completed: 2,
+      completed: 1,
       failed: 1
     },
     tasks: [
@@ -61,7 +72,7 @@ const employees = [
         completed: false,
         failed: false,
         title: "Design Landing Page",
-        description: "Create a landing page design for marketing.",
+        description: "Create landing page design.",
         date: "2026-02-26",
         category: "Design"
       },
@@ -71,7 +82,7 @@ const employees = [
         completed: false,
         failed: false,
         title: "Fix UI Bugs",
-        description: "Resolve UI issues reported by QA.",
+        description: "Resolve UI issues.",
         date: "2026-02-25",
         category: "Development"
       },
@@ -84,18 +95,29 @@ const employees = [
         description: "Optimize website images.",
         date: "2026-02-21",
         category: "Performance"
+      },
+      {
+        active: false,
+        newTask: false,
+        completed: false,
+        failed: true,
+        title: "Broken Feature Testing",
+        description: "Test failed feature deployment.",
+        date: "2026-02-22",
+        category: "QA"
       }
     ]
   },
+
   {
     id: 3,
     firstName: "Ishita",
     email: "employee3@example.com",
     password: 123,
     taskNumbers: {
-      active: 4,
+      active: 1,
       newTask: 1,
-      completed: 0,
+      completed: 2,
       failed: 0
     },
     tasks: [
@@ -105,17 +127,17 @@ const employees = [
         completed: false,
         failed: false,
         title: "Customer Follow-up",
-        description: "Call customers for service feedback.",
+        description: "Call customers for feedback.",
         date: "2026-02-26",
         category: "Support"
       },
       {
-        active: true,
+        active: false,
         newTask: false,
-        completed: false,
+        completed: true,
         failed: false,
         title: "Update Knowledge Base",
-        description: "Add new FAQs and guides.",
+        description: "Add FAQs and guides.",
         date: "2026-02-28",
         category: "Documentation"
       },
@@ -125,12 +147,13 @@ const employees = [
         completed: true,
         failed: false,
         title: "Resolve Tickets",
-        description: "Close pending support tickets.",
+        description: "Close support tickets.",
         date: "2026-02-22",
         category: "Support"
       }
     ]
   },
+
   {
     id: 4,
     firstName: "Rohan",
@@ -138,8 +161,8 @@ const employees = [
     password: 123,
     taskNumbers: {
       active: 2,
-      newTask: 0,
-      completed: 3,
+      newTask: 1,
+      completed: 0,
       failed: 1
     },
     tasks: [
@@ -159,32 +182,33 @@ const employees = [
         completed: false,
         failed: false,
         title: "Order Packaging",
-        description: "Supervise order packaging process.",
+        description: "Supervise packaging.",
         date: "2026-02-27",
         category: "Operations"
       },
       {
         active: false,
         newTask: false,
-        completed: true,
-        failed: false,
-        title: "Supplier Coordination",
-        description: "Coordinate delivery schedules.",
+        completed: false,
+        failed: true,
+        title: "Supplier Delay Issue",
+        description: "Handle supplier delay.",
         date: "2026-02-23",
         category: "Logistics"
       }
     ]
   },
+
   {
     id: 5,
     firstName: "Ananya",
     email: "employee5@example.com",
     password: 123,
     taskNumbers: {
-      active: 1,
-      newTask: 2,
+      active: 2,
+      newTask: 1,
       completed: 1,
-      failed: 2
+      failed: 1
     },
     tasks: [
       {
@@ -193,7 +217,7 @@ const employees = [
         completed: false,
         failed: false,
         title: "Social Media Campaign",
-        description: "Launch new social media campaign.",
+        description: "Launch campaign.",
         date: "2026-02-26",
         category: "Marketing"
       },
@@ -203,7 +227,7 @@ const employees = [
         completed: false,
         failed: false,
         title: "Content Calendar",
-        description: "Plan monthly content schedule.",
+        description: "Plan monthly schedule.",
         date: "2026-03-01",
         category: "Marketing"
       },
@@ -213,9 +237,19 @@ const employees = [
         completed: true,
         failed: false,
         title: "Email Newsletter",
-        description: "Send weekly newsletter.",
+        description: "Send newsletter.",
         date: "2026-02-22",
         category: "Communication"
+      },
+      {
+        active: false,
+        newTask: false,
+        completed: false,
+        failed: true,
+        title: "Ad Campaign Error",
+        description: "Fix failed ad campaign.",
+        date: "2026-02-24",
+        category: "Marketing"
       }
     ]
   }
