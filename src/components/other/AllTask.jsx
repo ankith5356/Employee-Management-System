@@ -14,8 +14,8 @@ const AllTask = (elem) => {
         </div>
 
     <div className=''>
-        {authData.employees.map(function(elem){
-            return <div className='border-2 border-emerald-400 mb-2 py-3 px-4 flex justify-between'>
+        {authData.employees.map(function(elem,idx){
+            return <div key={idx} className='border-2 border-emerald-400 mb-2 py-3 px-4 flex justify-between'>
                 <h2 className='w-1/5 text-lg font-semibold '>{elem.firstName}</h2>
                 <h2 className='w-1/5 text-blue-600 text-lg font-semibold'>{elem.taskNumbers.newTask}</h2>
                 <h2 className='w-1/5 text-yellow-600 text-lg font-semibold'>{elem.taskNumbers.active}</h2>
