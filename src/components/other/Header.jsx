@@ -1,10 +1,10 @@
 import React from 'react'
 
-const Header = ({data}) => {
+const Header = (props) => {
 
   const logOutUser=()=>{
     localStorage.setItem('loggedInUser','')
-    window.location.reload()
+    props.changeUser('')
   }
   return (
     <div className='flex items-end justify-between'>
