@@ -2,7 +2,7 @@ import React, { useContext } from 'react'
 import { AuthContext } from '../../context/AuthProvider'
 
 const AllTask = (elem) => {
-    const authData = useContext(AuthContext)
+    const [userData,setuserData] = useContext(AuthContext)
   return (
     <div id="alltask" className='bg-[#1C1C1C] p-5 mt-5 rounded-xl '>
         <div className='flex  justify-between mb-2 font-bold bg-red-400 py-3 px-5 rounded'>
@@ -14,7 +14,7 @@ const AllTask = (elem) => {
         </div>
 
     <div id="alltask1" className=''>
-        {authData.employees.map(function(elem,idx){
+        {userData.map(function(elem,idx){
             return <div key={idx} className='border-2 border-emerald-400 mb-2 py-3 px-4 flex justify-between'>
                 <h2 className='w-1/5 text-lg font-semibold '>{elem.firstName}</h2>
                 <h2 className='w-1/5 text-blue-600 text-lg font-semibold'>{elem.taskNumbers.newTask}</h2>

@@ -1,6 +1,9 @@
-import React, { useState } from 'react'
+import React, { useContext, useState } from 'react'
+import { AuthContext } from '../../context/AuthProvider'
 
 const CreateTask = () => {
+
+const [userData,setuserData] = useContext(AuthContext)
 
   const [taskTitle, setTaskTitle] = useState('')
   const [taskDate, setTaskDate] = useState('')
@@ -14,14 +17,17 @@ const CreateTask = () => {
     e.preventDefault()
     setNewTask({taskDate, taskTitle, category, description, active:false, newTask:true, completed:true,failed:false})
     
-    const data = JSON.parse(localStorage.getItem('employees'))
+    const data = userData
     
     data.forEach( function (elem) {
       if(assignTo == elem.firstName){
         elem.tasks.push(newTask)
-        console.log(elem)
+        elem.taskNumbers.newTask = elem.taskNumbers.newTask+1
       }
     })
+
+    setuserData(data)
+    console.log(data)
 
     setAssignTo('')
     setCategory('')
