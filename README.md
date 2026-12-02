@@ -2,6 +2,8 @@
 
 A responsive team task board built with React and Vite. It includes an overview dashboard, task filters and search, a team directory, task creation, and status updates.
 
+**Live demo:** https://ankith5356.github.io/Employee-Management-System/
+
 ## Run locally
 
 ```bash
