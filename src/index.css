@@ -1,17 +1,1 @@
-@import "tailwindcss";
-
-#tasklist::-webkit-scrollbar{
-    display: none;
-}
-
-#tasklistnumber::-webkit-scrollbar{
-    display: none;
-}
-
-#alltask::-webkit-scrollbar{
-    display: none;
-}
-
-#alltask1::-webkit-scrollbar{
-    display: none;
-}
+*{box-sizing:border-box}html{min-width:320px;scroll-behavior:smooth}body{margin:0}button{font:inherit}::selection{background:#c7ed91;color:#24271f}
